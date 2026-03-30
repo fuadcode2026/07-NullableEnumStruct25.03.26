@@ -1,0 +1,14 @@
+C:\Users\HP\source\repos\07-NullableEnumStruct 24.03\bin\Debug\net10.0\07-NullableEnumStruct 24.03.exe
+C:\Users\HP\source\repos\07-NullableEnumStruct 24.03\bin\Debug\net10.0\07-NullableEnumStruct 24.03.deps.json
+C:\Users\HP\source\repos\07-NullableEnumStruct 24.03\bin\Debug\net10.0\07-NullableEnumStruct 24.03.runtimeconfig.json
+C:\Users\HP\source\repos\07-NullableEnumStruct 24.03\bin\Debug\net10.0\07-NullableEnumStruct 24.03.dll
+C:\Users\HP\source\repos\07-NullableEnumStruct 24.03\bin\Debug\net10.0\07-NullableEnumStruct 24.03.pdb
+C:\Users\HP\source\repos\07-NullableEnumStruct 24.03\obj\Debug\net10.0\07-NullableEnumStruct 24.03.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\07-NullableEnumStruct 24.03\obj\Debug\net10.0\07-NullableEnumStruct 24.03.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\07-NullableEnumStruct 24.03\obj\Debug\net10.0\07-NullableEnumStruct 24.03.AssemblyInfo.cs
+C:\Users\HP\source\repos\07-NullableEnumStruct 24.03\obj\Debug\net10.0\07-NullableEnumStruct 24.03.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\07-NullableEnumStruct 24.03\obj\Debug\net10.0\07-NullableEnumStruct 24.03.dll
+C:\Users\HP\source\repos\07-NullableEnumStruct 24.03\obj\Debug\net10.0\refint\07-NullableEnumStruct 24.03.dll
+C:\Users\HP\source\repos\07-NullableEnumStruct 24.03\obj\Debug\net10.0\07-NullableEnumStruct 24.03.pdb
+C:\Users\HP\source\repos\07-NullableEnumStruct 24.03\obj\Debug\net10.0\07-NullableEnumStruct 24.03.genruntimeconfig.cache
+C:\Users\HP\source\repos\07-NullableEnumStruct 24.03\obj\Debug\net10.0\ref\07-NullableEnumStruct 24.03.dll
